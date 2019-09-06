@@ -86,6 +86,7 @@ now --prod
 ## :construction: Roadmap
 
 - Remove unused CSS with [next-purgecss](https://github.com/lucleray/next-purgecss) once Ant Design is supported
+- Typography.js integration
 
 ## :microscope: Tutorials
 
